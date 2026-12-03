@@ -1,0 +1,22 @@
+#!name=IP 与指纹检测 (本地节点)
+#!desc=常见 IP 归属地、纯净度、DNS 泄露及浏览器指纹检测网站强制走本地节点
+
+[Rule]
+DOMAIN-SUFFIX,whoer.net,本地节点
+DOMAIN-SUFFIX,browserleaks.com,本地节点
+DOMAIN-SUFFIX,ip.sb,本地节点
+DOMAIN-SUFFIX,ipinfo.io,本地节点
+DOMAIN-SUFFIX,ipleak.net,本地节点
+DOMAIN-SUFFIX,ip-api.com,本地节点
+DOMAIN-SUFFIX,ipapi.co,本地节点
+DOMAIN-SUFFIX,ping0.cc,本地节点
+DOMAIN-SUFFIX,scamalytics.com,本地节点
+DOMAIN-SUFFIX,ipcheck.ing,本地节点
+DOMAIN-SUFFIX,ip111.cn,本地节点
+DOMAIN-SUFFIX,ip.skk.moe,本地节点
+DOMAIN-SUFFIX,ip.gs,本地节点
+DOMAIN-SUFFIX,ifconfig.me,本地节点
+DOMAIN-SUFFIX,whatismyipaddress.com,本地节点
+DOMAIN-SUFFIX,dnsleaktest.com,本地节点
+DOMAIN-SUFFIX,dnscheck.tools,本地节点
+DOMAIN-SUFFIX,bgp.he.net,本地节点

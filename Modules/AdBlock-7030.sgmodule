@@ -1,0 +1,6 @@
+#!name=强效轻量去广告 (7:3 平衡版)
+#!desc=anti-AD (DOMAIN-SET 低内存模式) + AWAvenue 秋风广告规则，模块级优先拦截
+
+[Rule]
+DOMAIN-SET,https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt,REJECT
+RULE-SET,https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list,REJECT
