@@ -1,0 +1,7 @@
+# AI 补充规则（覆盖 iab0x00/AI.txt 尚未收录的域名）
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-KEYWORD,metamuse
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,linuxdo.org

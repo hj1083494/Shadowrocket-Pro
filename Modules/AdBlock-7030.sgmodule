@@ -1,6 +1,13 @@
 #!name=强效轻量去广告 (7:3 平衡版)
-#!desc=anti-AD (DOMAIN-SET 低内存模式) + AWAvenue 秋风广告规则，模块级优先拦截
+#!desc=顶部优先放行 AI 登录与风控域名，下方使用 anti-AD (DOMAIN-SET) + AWAvenue 秋风规则拦截广告
 
 [Rule]
+# 优先放行 AI 登录、风控与遥测域名
+DOMAIN-SUFFIX,statsigapi.net,AI
+DOMAIN-SUFFIX,featuregates.org,AI
+DOMAIN-SUFFIX,sentry.io,AI
+DOMAIN-SUFFIX,datadoghq.com,AI
+
+# 全局去广告规则
 DOMAIN-SET,https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt,REJECT
 RULE-SET,https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list,REJECT
